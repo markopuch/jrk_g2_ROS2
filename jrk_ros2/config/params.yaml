@@ -1,0 +1,9 @@
+jrk_node:
+  ros__parameters:
+    device_serial: ""
+    poll_hz: 10.0
+    send_target_on_start: false
+    target_on_start: 0
+    clear_errors_on_start: true
+    clear_errors_on_target: true
+    stop_on_shutdown: true

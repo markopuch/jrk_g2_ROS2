@@ -149,7 +149,7 @@ jrk2gui
 
 ```bash
 cd ~/tesis_ws
-source /opt/ros/humble/setup.bash
+source /opt/ros/$ROS_DISTRO/setup.bash
 colcon build --packages-select jrk_ros2
 source install/setup.bash
 ```

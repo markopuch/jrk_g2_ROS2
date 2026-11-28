@@ -9,9 +9,19 @@ Este paquete resuelve dos tareas principales:
 2. Leer y publicar la telemetría principal del controlador.
 3. Probar el controlador desde una interfaz de escritorio con slider.
 
+## Dependencias
+
+Las dependencias declaradas en `package.xml` (rclpy, std_msgs, PyYAML, tkinter) se instalan
+con rosdep desde la raíz del workspace:
+
+```bash
+rosdep install --from-paths src --ignore-src -y
+```
+
 ## Dependencia externa
 
-La comunicación USB se hace a través de las herramientas oficiales de Pololu.
+La comunicación USB se hace a través de las herramientas oficiales de Pololu. rosdep no las
+instala, así que hay que hacerlo a mano.
 
 Descarga el paquete para Linux desde:
 

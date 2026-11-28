@@ -7,13 +7,15 @@
   <maintainer email="mpuchuri@utec.edu.pe">utec</maintainer>
   <license>Apache-2.0</license>
 
-  <buildtool_depend>ament_python</buildtool_depend>
-
   <exec_depend>rclpy</exec_depend>
   <exec_depend>std_msgs</exec_depend>
   <exec_depend>python3-yaml</exec_depend>
   <exec_depend>launch</exec_depend>
   <exec_depend>launch_ros</exec_depend>
+
+  <!-- Script jrk_dashboard.
+       jrk2cmd (Pololu) no tiene clave rosdep: ver "Dependencia externa" en el readme. -->
+  <exec_depend>python3-tk</exec_depend>
 
   <test_depend>ament_copyright</test_depend>
   <test_depend>ament_flake8</test_depend>
